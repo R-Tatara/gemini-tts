@@ -1,0 +1,34 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ===== Virtual Environment (uv) =====
+.venv/
+.uv/
+
+# ===== Build / Packaging =====
+build/
+dist/
+*.egg-info/
+
+# ===== Test / Coverage =====
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+
+# ===== Logs =====
+*.log
+
+# ===== Images (temporary / local) =====
+*.png
+*.jpg
+*.jpeg

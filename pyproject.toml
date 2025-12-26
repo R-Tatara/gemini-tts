@@ -1,0 +1,10 @@
+[project]
+name = "gemini-tts"
+version = "0.1.0"
+description = "This sample generates audio using a text-based prompt."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.56.0",
+]
+license = { text = "MIT" }
