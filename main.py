@@ -5,7 +5,7 @@ from google.genai import types
 
 
 def generate_tts():
-	GOOGLE_API_KEY = "AIzaSyAMsd0qhUnq8wRp5zQU7OORJaHj_J3x3vY"
+	GOOGLE_API_KEY = "your-api-key"
 	client = genai.Client(api_key=GOOGLE_API_KEY)
 
 	# TTSテキスト
